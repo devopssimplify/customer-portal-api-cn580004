@@ -7,7 +7,7 @@ metadata:
   annotations:
     github.com/project-slug: renaissance-apps/customer-portal-api-cn580004
     backstage.io/kubernetes-id: customer-portal-api-cn580004
-    backstage.io/kubernetes-namespace: cn580004
+    backstage.io/kubernetes-namespace: adm-101
     backstage.io/source-location: url:https://github.com/renaissance-apps/customer-portal-api-cn580004
   tags:
     - dotnet
